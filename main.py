@@ -646,5 +646,6 @@ def handle_other_content(message):
     )
 
 if __name__ == "__main__":
-    print(" Бот запущений і працює...")
-    bot.polling(none_stop=True, interval=0, timeout=20)
+    bot.remove_webhook()
+    print("Бот запущений і працює...")
+    bot.polling(none_stop=True)
